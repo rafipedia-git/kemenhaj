@@ -176,7 +176,7 @@ window.SITE = {
 {
   "id": "mutasi",
   "icon": "transfer",
-  "title": "Mutasi Keberangkatan Haji Reguler",
+  "title": "Mutasi Keberangkatan Haji",
   "summary": "Ketentuan, persyaratan, dan alur mutasi keberangkatan jemaah haji reguler.",
 
   "intro": "Jemaah dapat berkonsultasi tentang mutasi keberangkatan masuk atau keluar Kota Salatiga. Permohonan diajukan kepada Kantor Kementerian Haji dan Umrah Kabupaten/Kota tempat jemaah mendaftar, kemudian diproses melalui kantor wilayah asal dan tujuan.",
