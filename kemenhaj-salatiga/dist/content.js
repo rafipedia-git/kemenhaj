@@ -172,46 +172,91 @@ window.SITE = {
       ],
       
     },
+    
+{
+  "id": "mutasi",
+  "icon": "transfer",
+  "title": "Mutasi Keberangkatan Haji Reguler",
+  "summary": "Ketentuan, persyaratan, dan alur mutasi keberangkatan jemaah haji reguler.",
+
+  "intro": "Jemaah dapat berkonsultasi tentang mutasi keberangkatan masuk atau keluar Kota Salatiga. Permohonan diajukan kepada Kantor Kementerian Haji dan Umrah Kabupaten/Kota tempat jemaah mendaftar, kemudian diproses melalui kantor wilayah asal dan tujuan.",
+
+  "eligibility": {
+    "title": "Siapa yang dapat mengajukan mutasi?",
+    "paragraphs": [
+      "Jemaah Haji Reguler yang telah melakukan konfirmasi pelunasan atau pembayaran pelunasan Bipih dan memiliki alasan penggabungan keluarga, pindah tugas/dinas, atau perpindahan domisili sesuai ketentuan.",
+
+      "Mutasi keberangkatan dapat dilakukan antarprovinsi antarembarkasi, antarprovinsi dalam satu embarkasi, atau antarkabupaten/kota dalam satu provinsi yang berbeda embarkasi.",
+
+      "Perubahan data kependudukan saja tidak selalu sama dengan mutasi keberangkatan. Konsultasikan jenis layanan yang diperlukan kepada petugas."
+    ]
+  },
+
+  "important": [
+    "Permohonan dapat diajukan sejak hari pertama pelunasan Bipih dan paling lambat 10 hari kalender setelah berakhirnya masa pelunasan Bipih tahap kedua.",
+
+    "Jemaah harus telah melakukan konfirmasi pelunasan atau pembayaran pelunasan Bipih.",
+
+    "Mutasi tidak dapat diajukan dengan alasan bergabung dengan Kelompok Bimbingan Ibadah Haji dan Umrah (KBIHU).",
+
+    "Mutasi tidak berlaku untuk berpindah dari haji reguler ke haji khusus atau sebaliknya.",
+
+    "Persetujuan memerlukan verifikasi dan ketersediaan kapasitas kursi (seat) penerbangan di wilayah tujuan."
+  ],
+
+  "documents": [
+    "Surat permohonan mutasi keberangkatan kepada Kepala Kantor Kementerian Haji dan Umrah Kabupaten/Kota tempat jemaah mendaftar.",
+
+    "Berkas pendukung sesuai alasan pengajuan, sebagaimana daftar berikut."
+  ],
+
+  "documentGroups": [
     {
-      "id": "mutasi",
-      "icon": "transfer",
-      "title": "Mutasi Haji",
-      "summary": "Informasi penyesuaian data layanan bagi jamaah yang pindah domisili.",
-      "intro": "Pilih mutasi masuk atau keluar Kota Salatiga. Koordinasi dilakukan bersama kantor asal dan kantor tujuan sesuai jenis permohonan.",
-      "documents": [
-        "Surat permohonan mutasi atau penyesuaian data.",
-        "KTP dan Kartu Keluarga sesuai domisili terbaru.",
-        "Surat Pendaftaran Haji (SPH) atau bukti pendaftaran dan nomor porsi.",
-        "Bukti setoran awal Bipih; bukti pelunasan apabila sudah melunasi."
-      ],
-      "steps": [
-        "Konsultasikan mutasi masuk atau keluar kepada petugas.",
-        "Siapkan dokumen domisili dan bukti pendaftaran.",
-        "Ajukan permohonan untuk pemeriksaan.",
-        "Ikuti verifikasi dan koordinasi antarkantor.",
-        "Terima konfirmasi hasil penyesuaian data."
-      ],
-      "note": "Daftar ini merupakan berkas persiapan awal. Rincian administrasi, jadwal, dan persetujuan mutasi mengikuti pemeriksaan kantor asal/tujuan serta ketentuan musim haji berjalan.",
-      "eligibility": {
-        "title": "Siapa yang dapat mengajukan mutasi?",
-        "paragraphs": [
-          "Jamaah haji yang telah terdaftar dan pindah domisili dapat berkonsultasi untuk penyesuaian data serta pengurusan mutasi masuk atau keluar Kota Salatiga.",
-          "Untuk mutasi embarkasi, alasan yang diperkenankan meliputi pindah domisili; penggabungan dengan suami, istri, anak kandung, saudara kandung, atau orang tua kandung; serta kedinasan.",
-          "Petugas akan membedakan perubahan data domisili dengan mutasi embarkasi, memeriksa dokumen, dan berkoordinasi dengan kantor asal/tujuan. Mutasi tidak otomatis mempercepat keberangkatan."
-        ]
-      },
-      "documentGroups": [
-        {
-          "title": "Berkas sesuai alasan pengajuan",
-          "items": [
-            "Pindah domisili: dokumen perpindahan penduduk apabila dipersyaratkan.",
-            "Penggabungan keluarga: akta nikah, akta kelahiran, atau dokumen lain yang membuktikan hubungan keluarga.",
-            "Kedinasan: surat penugasan atau dokumen kedinasan yang relevan."
-          ]
-        }
-      ],
-      
+      "title": "Penggabungan suami atau istri yang terpisah",
+      "items": [
+        "Surat nikah."
+      ]
+    },
+    {
+      "title": "Penggabungan anak kandung, orang tua kandung, atau saudara kandung yang terpisah",
+      "items": [
+        "Kartu Keluarga, akta kelahiran, atau Surat Kenal Lahir yang membuktikan hubungan keluarga."
+      ]
+    },
+    {
+      "title": "Pindah tugas atau dinas",
+      "items": [
+        "Surat keterangan mutasi dari instansi yang bersangkutan."
+      ]
+    },
+    {
+      "title": "Perpindahan domisili",
+      "items": [
+        "Surat keterangan domisili, KTP, dan Kartu Keluarga pada tempat domisili yang baru."
+      ]
     }
+  ],
+
+  "steps": [
+    "Jemaah mengajukan surat permohonan mutasi beserta berkas persyaratan ke Kantor Kementerian Haji dan Umrah Kabupaten/Kota tempat mendaftar.",
+
+    "Petugas kantor kabupaten/kota melakukan klarifikasi, verifikasi, dan input data mutasi ke Sistem Informasi Kementerian; kantor kemudian meneruskan permohonan kepada Kantor Wilayah asal.",
+
+    "Kantor Wilayah asal memverifikasi persyaratan dan meminta konfirmasi Kantor Wilayah tujuan tentang ketersediaan kapasitas kursi penerbangan. Jika tidak tersedia, permohonan ditolak.",
+
+    "Jika kursi tersedia, Kantor Wilayah asal mengonfirmasi usulan dalam sistem dan meneruskan surat permohonan ke Kantor Wilayah tujuan.",
+
+    "Kantor Wilayah tujuan mengonfirmasi data mutasi yang disetujui dan mengunggah surat persetujuan melalui sistem kepada Direktorat Jenderal Pelayanan Haji; data paspor dan bio visa direkam jika belum dilakukan.",
+
+    "Untuk mutasi antarembarkasi, selisih kurang pelunasan Bipih harus dibayar dan selisih lebih diproses pengembaliannya sesuai ketentuan, termasuk proses rekonsiliasi.",
+
+    "Jemaah mutasi antarembarkasi menyerahkan bukti setoran lunas Bipih mutasi dan paspor kepada Kantor Wilayah tujuan."
+  ],
+
+  "note": "Mutasi tidak otomatis mempercepat keberangkatan. Jemaah yang pernah mengajukan mutasi pada tahun sebelumnya wajib mengajukan permohonan kembali. Bagi jemaah mutasi antarembarkasi yang menunda keberangkatan, pelunasan tahun berikutnya dilakukan di provinsi tempat mendaftar.",
+
+  "legalBasis": "Keputusan Direktur Jenderal Pelayanan Haji Nomor KEP-31/PL/2026 tentang Perubahan atas KEP-3/PL/2025 mengenai Petunjuk Pelaksanaan Mutasi Keberangkatan Jemaah Haji Reguler (ditetapkan 25 November 2026)."
+}
   ],
   "vision": "Pelayanan haji dan umrah yang profesional, terbuka, akuntabel, berorientasi pada jamaah, memperhatikan kesehatan, dan selaras dengan tuntunan syariat.",
   "missions": [

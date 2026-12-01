@@ -176,12 +176,96 @@ Dalam kurung waktu dari 1966 hingga 2024, nomenklatur haji kembali menjadi direk
   toggle.addEventListener('click',()=>{const open=toggle.getAttribute('aria-expanded')!=='true';toggle.setAttribute('aria-expanded',String(open));menuEl.classList.toggle('open',open)});
   document.addEventListener('keydown',ev=>{if(ev.key==='Escape'){menuEl.classList.remove('open');toggle.setAttribute('aria-expanded','false')}});
   const dialog=document.getElementById('service-dialog');
-  function openService(id){
-    const s=S.services.find(s=>s.id===id);if(!s)return;
-    dialog.innerHTML=`<div class="dialog-header"><h2 id="dialog-title">${e(s.title)}</h2><button class="close-dialog" aria-label="Tutup panduan">×</button></div><div class="dialog-body"><p>${e(s.intro)}</p><div class="eligibility faq"><details><summary>${e(s.eligibility.title)}</summary>${s.eligibility.paragraphs.map(x=>`<p>${e(x)}</p>`).join('')}</details></div><h3>Dokumen / berkas yang perlu dipersiapkan</h3><ul class="document-list">${s.documents.map(d=>`<li>${e(d)}</li>`).join('')}</ul>${(s.documentGroups||[]).map(g=>`<section class="document-group"><h4>${e(g.title)}</h4><ul class="document-list">${g.items.map(x=>`<li>${e(x)}</li>`).join('')}</ul></section>`).join('')}<h3>Alur pelayanan</h3><ol>${s.steps.map(x=>`<li>${e(x)}</li>`).join('')}</ol></p></div>`;
-    dialog.showModal();document.body.style.overflow='hidden';
-    dialog.querySelector('.close-dialog').addEventListener('click',()=>dialog.close());
-  }
+  
+function openService(id) {
+  const s = S.services.find(service => service.id === id);
+  if (!s) return;
+
+  const eligibilityHTML = s.eligibility
+    ? `<div class="eligibility faq">
+        <details>
+          <summary>${e(s.eligibility.title)}</summary>
+          ${s.eligibility.paragraphs.map(
+            p => `<p>${e(p)}</p>`
+          ).join('')}
+        </details>
+      </div>`
+    : '';
+
+  const importantHTML = (s.important || []).length
+    ? `<section class="document-group">
+        <h3>Ketentuan penting</h3>
+        <ul class="document-list">
+          ${s.important.map(
+            item => `<li>${e(item)}</li>`
+          ).join('')}
+        </ul>
+      </section>`
+    : '';
+
+  const documentGroupsHTML = (s.documentGroups || [])
+    .map(group => `
+      <section class="document-group">
+        <h4>${e(group.title)}</h4>
+        <ul class="document-list">
+          ${group.items.map(
+            item => `<li>${e(item)}</li>`
+          ).join('')}
+        </ul>
+      </section>
+    `).join('');
+
+  const noteHTML = s.note
+    ? `<p class="small-note">${e(s.note)}</p>`
+    : '';
+
+  const legalBasisHTML = s.legalBasis
+    ? `<p class="service-basis small-note">
+        <strong>Dasar hukum:</strong>
+        ${e(s.legalBasis)}
+      </p>`
+    : '';
+
+  dialog.innerHTML = `
+    <div class="dialog-header">
+      <h2 id="dialog-title">${e(s.title)}</h2>
+      <button class="close-dialog"
+              aria-label="Tutup panduan">×</button>
+    </div>
+
+    <div class="dialog-body">
+      <p>${e(s.intro)}</p>
+
+      ${eligibilityHTML}
+      ${importantHTML}
+
+      <h3>Dokumen / berkas yang perlu dipersiapkan</h3>
+      <ul class="document-list">
+        ${s.documents.map(
+          d => `<li>${e(d)}</li>`
+        ).join('')}
+      </ul>
+
+      ${documentGroupsHTML}
+
+      <h3>Alur pelayanan</h3>
+      <ol>
+        ${s.steps.map(
+          step => `<li>${e(step)}</li>`
+        ).join('')}
+      </ol>
+
+      ${noteHTML}
+      ${legalBasisHTML}
+    </div>
+  `;
+
+  dialog.showModal();
+  document.body.style.overflow = 'hidden';
+
+  dialog.querySelector('.close-dialog')
+    .addEventListener('click', () => dialog.close());
+}
   document.querySelectorAll('[data-service]').forEach(b=>b.addEventListener('click',()=>openService(b.dataset.service)));
   dialog.addEventListener('close',()=>{document.body.style.overflow=''});
   dialog.addEventListener('click',ev=>{if(ev.target===dialog){const r=dialog.getBoundingClientRect();if(ev.clientX<r.left||ev.clientX>r.right||ev.clientY<r.top||ev.clientY>r.bottom)dialog.close()}});
